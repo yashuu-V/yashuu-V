@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yashuu-v&label=Profile%20views&color=0e75b6&style=flat" alt="yashuu-v" /> </p>
 
-- 🔭 I’m recently worked on **Genomic Data Analysis Platform**
+- 🔭 I recently worked on **Genomic Data Analysis Platform**
 
 - 🌱 I’m currently learning **Data science**
 
