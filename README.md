@@ -1,13 +1,15 @@
 <h1 align="center">Hi 👋, I'm Yashaswini V</h1>
-<h3 align="center">A passionate Full Stack Developer and UI/UX Designer from India</h3>
+<h3 align="center">Computer Science and Engineering Graduate </h3>
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=yashuu-v&label=Profile%20views&color=0e75b6&style=flat" alt="yashuu-v" />
 </p>
 
 - 🌱 I’m currently learning **Data Science and Machine Learning**
+  
+- 👨‍💻 I was a **Python Full Stack Trainee at Palle Technologies, Bengaluru**
 
-- 👨‍💻 All of my projects are available on **GitHub**
+- 💻 Experienced in **Python, Django, Flask, React.js, MERN Stack, AWS, and UI/UX Design**
 
 - 💬 Ask me about **Python, Django, MERN Stack, React.js, UI/UX Design**
 
